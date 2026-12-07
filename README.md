@@ -62,7 +62,7 @@ drive.mount("/content/drive")
 
 ### 3. Prepare your own dataset file
 
-**The dataset and model files are not stored in this repository.** You can download them from the shared Google Drive project folder above. The notebook expects `MyDrive/CIFAR10_Project/cifar10.npz` to exist in your own mounted Drive.
+The dataset and model files are not stored in this repository. You can download them from the shared Google Drive project folder above. The notebook expects `MyDrive/CIFAR10_Project/cifar10.npz` to exist in your own mounted Drive.
 
 For your first run, add this setup cell after connecting Drive and before the notebook's data-loading cell:
 
@@ -140,7 +140,7 @@ These figures come from the saved outputs in [commit `0cdd214`](https://github.c
 
 The original CNN finished with slightly higher validation accuracy, while the augmentation CNN finished with lower validation loss. Augmentation makes the training task harder, so its lower training accuracy is not directly comparable to training accuracy without augmentation.
 
-I used different learning-rate schedules for the final models. These single runs do **not** establish that either approach is universally better.
+I used different learning-rate schedules for the final models. These single runs do not establish that either approach is better.
 
 ## TensorBoard charts
 
@@ -201,9 +201,9 @@ GitHub commits preserve the notebook's code and saved cell outputs. They do not 
 
 My next steps are to freeze the chosen training protocol, evaluate the final model on the held-out test set, and compare methods with matched schedules and repeated seeds.
 
-## Interesting bit of Info
+## Interesting bit of info
 
-I was able to write the code in 2 days. I didn't need weeks of commits. How you ask? It benefits you greatly to take CSC 632 Artificial Intelligence, CSC 606 Machine Learning, and CSC 648 Deep Learning in the same semester. The concepts AND assignments overlap greatly. This is probably my 7th CNN assignment this semester between the 3 courses, IFKYK.
+I was able to write the code in 2 days. I didn't need weeks of commits. How, you ask? It benefits you greatly to take CSC 632 Artificial Intelligence, CSC 606 Machine Learning, and CSC 648 Deep Learning in the same semester. The concepts AND assignments overlap greatly. This is probably my 7th CNN assignment this semester between the 3 courses, IFKYK.
 
 ## References
 
