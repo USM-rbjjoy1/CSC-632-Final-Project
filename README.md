@@ -38,7 +38,7 @@ The code and notebook results are saved in GitHub, while the dataset, trained mo
 
 [Open the shared Google Drive project folder](https://drive.google.com/drive/folders/1vq4q_QYoYB5CzG_1mrs9ECAgnLCzAsJY?usp=drive_link)
 
-The folder is shared as **Anyone with the link — Viewer**. I checked that it could be opened without signing in. It contains `cifar10.npz`, model checkpoints, CSV histories, and TensorBoard event files. The results below use the December 2 baseline and augmentation run folders; newer runs may also be present.
+The folder is shared as Anyone with the link — Viewer. It contains `cifar10.npz`, model checkpoints, CSV histories, and TensorBoard event files. The results below use the December 2 baseline and augmentation run folders.
 
 To use these files in your own Colab session, download and copy the files into your own Drive under `MyDrive/CIFAR10_Project`, preserving the folder structure, or adjust the notebook paths to your local copies. Opening a shared folder does not automatically mount it in Colab.
 
