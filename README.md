@@ -201,3 +201,4 @@ I was able to write the code in 2 days. I didn't need weeks of commits. How you 
 - [Keras model training APIs](https://keras.io/api/models/model_training_apis/)
 - [TensorBoard callback documentation](https://www.tensorflow.org/api_docs/python/tf/keras/callbacks/TensorBoard)
 - [Keras model saving and serialization](https://keras.io/guides/serialization_and_saving/)
+- [ACM Report Inspiration](https://dl.acm.org/doi/epdf/10.1145/3582197.3582216)
