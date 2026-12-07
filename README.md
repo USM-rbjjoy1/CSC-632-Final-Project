@@ -1,4 +1,4 @@
-# CIFAR-10 Image Classification with TensorFlow
+# Classifying Tiny Images with a Convolutional Neural Network
 
 **CSC 632 Final Project**
 
