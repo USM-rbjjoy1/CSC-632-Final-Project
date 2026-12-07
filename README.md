@@ -32,6 +32,16 @@ The CNN uses two convolution layers with 32 and 64 filters, each followed by max
 
 Training uses Adam, batch size 128, and sparse categorical cross-entropy with `from_logits=True`. The output layer returns raw class scores rather than applying softmax.
 
+## Project files
+
+The code and notebook results are saved in GitHub, while the dataset, trained models, and TensorBoard logs are saved in Google Drive.
+
+[Open the shared Google Drive project folder](https://drive.google.com/drive/folders/1vq4q_QYoYB5CzG_1mrs9ECAgnLCzAsJY?usp=drive_link)
+
+The folder is shared as **Anyone with the link — Viewer**. I checked that it could be opened without signing in. It contains `cifar10.npz`, model checkpoints, CSV histories, and TensorBoard event files. The results below use the December 2 baseline and augmentation run folders; newer runs may also be present.
+
+To use these files in your own Colab session, download and copy the files into your own Drive under `MyDrive/CIFAR10_Project`, preserving the folder structure, or adjust the notebook paths to your local copies. Opening a shared folder does not automatically mount it in Colab.
+
 ## How to run
 
 ### 1. Open the notebook
@@ -52,7 +62,7 @@ drive.mount("/content/drive")
 
 ### 3. Prepare your own dataset file
 
-**My Google Drive files are not included in this repository.** The notebook expects `MyDrive/CIFAR10_Project/cifar10.npz` to exist.
+**The dataset and model files are not stored in this repository.** You can download them from the shared Google Drive project folder above. The notebook expects `MyDrive/CIFAR10_Project/cifar10.npz` to exist in your own mounted Drive.
 
 For your first run, add this setup cell after connecting Drive and before the notebook's data-loading cell:
 
@@ -96,7 +106,7 @@ The recovery cell is optional for an uninterrupted run: it does nothing when `mo
 
 ### 5. Open both TensorBoard views
 
-After training, update the `baseline_logs` and `augmentation_logs` paths in the final viewer cells to match the run folders printed during **your** training. The committed paths identify my recorded runs and will not exist in your Drive unless you create those folders yourself.
+After training, update the `baseline_logs` and `augmentation_logs` paths in the final viewer cells to match the run folders printed during **your** training. To view my recorded runs without retraining, copy their logs from the shared project folder into the matching locations in your own Drive, or adjust the viewer paths to your copies.
 
 Run each viewer cell to display its model's saved logs. Select **Scalars** and both `train` and `validation`. Epoch-chart step 0 means epoch 1, and step 19 means epoch 20. Use raw values, or set smoothing to zero, when reporting exact results.
 
