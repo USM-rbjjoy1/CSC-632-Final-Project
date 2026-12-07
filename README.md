@@ -203,7 +203,7 @@ My next steps are to freeze the chosen training protocol, evaluate the final mod
 
 ## Interesting bit of info
 
-I was able to write the code in 2 days. I didn't need weeks of commits. How, you ask? It benefits you greatly to take CSC 632 Artificial Intelligence, CSC 606 Machine Learning, and CSC 648 Deep Learning in the same semester. The concepts AND assignments overlap greatly. This is probably my 7th CNN assignment this semester between the 3 courses, IFKYK.
+I was able to write the code in 2 days. I didn't need weeks of commits. How, you ask? It benefits you greatly to take CSC 632 Artificial Intelligence, CSC 606 Machine Learning, and CSC 648 Deep Learning in the same semester. The concepts AND assignments overlap greatly. This is probably my 7th CNN assignment this semester between the 3 courses. Also, I'm an engineer at Microsoft and have access to some of the best AI/ML GitHub repositories in the industry. 
 
 ## References
 
